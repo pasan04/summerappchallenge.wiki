@@ -10,5 +10,8 @@ Welcome to the summerappchallenge wiki!
 3. Run the project.
 `python manage.py runserver`
 
+4. Apply the database changes
+`python manage.py migrate`
+
 
 
