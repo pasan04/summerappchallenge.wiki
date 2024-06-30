@@ -13,5 +13,8 @@ Welcome to the summerappchallenge wiki!
 4. Apply the database changes
 `python manage.py migrate`
 
+5. To create a super user with having all the credentials.
+`python manage.py createsuperuser`
+
 
 
