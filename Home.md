@@ -16,5 +16,8 @@ Welcome to the summerappchallenge wiki!
 5. To create a super user with having all the credentials.
 `python manage.py createsuperuser`
 
+6. Using Django shell for creating and querying data
+python manage.py shell
+
 
 
