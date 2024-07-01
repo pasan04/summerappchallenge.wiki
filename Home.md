@@ -17,7 +17,7 @@ Welcome to the summerappchallenge wiki!
 `python manage.py createsuperuser`
 
 6. Using Django shell for creating and querying data
-python manage.py shell
+`python manage.py shell`
 
 
 
