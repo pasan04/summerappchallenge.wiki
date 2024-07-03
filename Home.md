@@ -24,5 +24,7 @@ REST implementation of [Django](https://www.djangoproject.com/) authentication s
 
 Reference - https://djoser.readthedocs.io/en/latest/getting_started.html
 
+http://localhost:8000/auth/users/
+
 
 
